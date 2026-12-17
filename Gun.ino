@@ -8,7 +8,7 @@
 #define SCREEN_HEIGHT 64
 #define OLED_RESET -1
 #define MAX_ATTEMPTS 4
-#define NEXT_TURN_SECONDS 8     // مدة العد التنازلي بين الأدوار (لازم تطابق waitKey بالبايثون)
+#define NEXT_TURN_SECONDS 8     
 
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 
@@ -28,10 +28,9 @@ bool waitingResult = false;
 unsigned long captureTime = 0;
 
 // العد التنازلي بين الأدوار
-bool inGameOver = false;             // هل نحن بفترة الانتظار بعد GAME OVER؟
-unsigned long gameOverStart = 0;     // وقت بداية العد
-int lastCountShown = -1;             // آخر رقم انعرض (عشان نعيد الرسم لما يتغير بس)
-
+bool inGameOver = false;          
+unsigned long gameOverStart = 0;    
+int lastCountShown = -1;            
 //  oledمصفوفة لرسم القلوب على ال 
 const unsigned char PROGMEM heart_bmp[] = {
   0b00000000, 0b00000000,
