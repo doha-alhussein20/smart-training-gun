@@ -168,7 +168,7 @@ void updateOLEDDisplay() {
     display.setCursor(0, 46);
     display.print(F("NEXT PLAYER IN"));
 
-    display.setTextSize(3);
+    display.setTextSize(2);
     display.setCursor(100, 38);
     display.print(secondsLeft());
   } else {
